@@ -1428,20 +1428,22 @@
 
   /* Wide screens (iPhone Duo inner display, tablets): v2.0.7 */
   @media (min-width: 700px) {
-    #app { max-width: 1100px; }
-    #tab-bar { max-width: 1100px; }
-    .save-workout-wrap { max-width: 1100px; margin: 0 auto; }
-    #version-footer { max-width: 1100px !important; }
+    #app { max-width: none; }
+    #tab-bar { max-width: none; }
+    .save-workout-wrap { max-width: none; margin: 0; }
+    #version-footer { max-width: none !important; }
     .rest-timer-overlay { max-width: 420px; }
 
     #workout-list {
-      display: grid; grid-template-columns: 1fr 1fr;
-      column-gap: 16px; align-content: start;
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      column-gap: 16px; align-content: start; align-items: start;
+      padding-left: 24px; padding-right: 24px;
     }
+    .day-group { min-width: 0; }
     #week-scroller { padding-left: 24px; padding-right: 24px; }
 
     #exercise-list {
-      display: grid; grid-template-columns: 1fr 1fr;
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
       column-gap: 14px; align-items: start;
       padding-left: 24px; padding-right: 24px;
     }
@@ -2368,17 +2370,20 @@ function buildWorkoutList() {
   const el = document.getElementById('workout-list');
   el.innerHTML = '';
   WORKOUTS.forEach((wo, i) => {
+    const grp = document.createElement('div');
+    grp.className = 'day-group';
+    el.appendChild(grp);
     const dayEl = document.createElement('div');
     dayEl.className = 'day-label';
     dayEl.textContent = DAYS[i];
-    el.appendChild(dayEl);
+    grp.appendChild(dayEl);
 
     if (wo.isRest) {
       const card = document.createElement('div');
       card.className = 'rest-card';
       card.innerHTML = `<div class="card-accent-bar" style="opacity:0.3;"></div>
         <div><div class="rest-name" style="color:rgba(255,159,10,0.5);">Rest Day</div><div class="rest-sub">Recovery & growth</div></div>`;
-      el.appendChild(card);
+      grp.appendChild(card);
       return;
     }
 
@@ -2412,7 +2417,7 @@ function buildWorkoutList() {
       </div>
     `;
     card.onclick = () => showDetail(wo);
-    el.appendChild(card);
+    grp.appendChild(card);
   });
 }
 
