@@ -1704,11 +1704,13 @@
   </div>
   <style>.tos-open, #tos-modal.open { display: block !important; }</style>
 
-  <!-- Version Footer (v2.0.7: moved to bottom edge, ignores taps except the tag) -->
-  <div class="version-footer" id="version-footer" style="position:fixed;bottom:calc(var(--safe-bottom) + 64px);left:8px;z-index:150;width:auto;max-width:320px;padding:0;text-align:left;display:none;pointer-events:none;">
-    <div class="version-tag" onclick="document.getElementById('changelog').classList.toggle('open')" style="background:rgba(255,159,10,0.15);color:#FF9F0A;pointer-events:auto;">v2.0.7-dev</div>
-    <div>MackTrak [DEV] · Built with 🦾</div>
-    <div class="version-changelog" id="changelog" style="pointer-events:auto;">
+  <!-- Version Footer (v2.0.7: centered badge above tab bar; changelog opens as a closable sheet) -->
+  <div id="version-footer" style="position:fixed;bottom:calc(var(--safe-bottom) + 64px);left:50%;transform:translateX(-50%);z-index:150;width:auto;display:none;pointer-events:none;text-align:center;">
+    <div onclick="toggleChangelog()" style="pointer-events:auto;display:inline-block;background:rgba(255,159,10,0.18);color:#FF9F0A;font:600 11px -apple-system,sans-serif;letter-spacing:0.5px;padding:5px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;">v2.0.7-dev · MackTrak [DEV]</div>
+  </div>
+  <div id="changelog-backdrop" onclick="toggleChangelog(false)" style="display:none;position:fixed;inset:0;z-index:600;background:rgba(0,0,0,0.55);"></div>
+  <div id="changelog" style="display:none;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--safe-bottom) + 110px);z-index:601;width:min(92vw,560px);max-height:55vh;overflow-y:auto;-webkit-overflow-scrolling:touch;background:#1a1a1c;border:1px solid rgba(255,159,10,0.25);border-radius:16px;padding:16px 18px;font:12px/1.6 -apple-system,sans-serif;color:rgba(255,255,255,0.75);text-align:left;">
+    <button onclick="toggleChangelog(false)" aria-label="Close" style="position:sticky;top:0;float:right;width:34px;height:34px;border-radius:17px;background:rgba(255,159,10,0.2);color:#FF9F0A;font-size:18px;line-height:34px;text-align:center;">✕</button>
       <strong>v2.0.7-dev</strong> — Layout fixes<br>
       • New PR banner now fully hidden until a PR fires<br>
       • Save Workout button no longer covers the last set<br>
@@ -1734,7 +1736,6 @@
       • 12-week workout tracker with 7-day split<br>
       • Body weight, nutrition, water tracking<br>
       • User auth, guest mode, admin dashboard<br>
-    </div>
   </div>
 
   <!-- PROGRAM BUILDER -->
@@ -2047,6 +2048,14 @@ function showAuthScreen() {
   document.getElementById('screen-food').classList.remove('active');
   document.getElementById('screen-detail').classList.remove('active');
   document.getElementById('tab-bar').style.display = 'none';
+}
+
+function toggleChangelog(force) {
+  var c = document.getElementById('changelog'), bd = document.getElementById('changelog-backdrop');
+  var open = (typeof force === 'boolean') ? force : c.style.display === 'none';
+  c.style.display = open ? 'block' : 'none';
+  bd.style.display = open ? 'block' : 'none';
+  if (open) c.scrollTop = 0;
 }
 
 async function showApp() {
