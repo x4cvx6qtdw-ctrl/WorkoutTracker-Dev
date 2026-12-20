@@ -1431,7 +1431,6 @@
     #app { max-width: none; }
     #tab-bar { max-width: none; }
     .save-workout-wrap { max-width: none; margin: 0; }
-    #version-footer { max-width: none !important; }
     .rest-timer-overlay { max-width: 420px; }
 
     #workout-list {
@@ -1706,7 +1705,7 @@
   <style>.tos-open, #tos-modal.open { display: block !important; }</style>
 
   <!-- Version Footer (v2.0.7: moved to bottom edge, ignores taps except the tag) -->
-  <div class="version-footer" id="version-footer" style="position:fixed;bottom:2px;left:50%;transform:translateX(-50%);z-index:1;width:100%;max-width:430px;display:none;pointer-events:none;">
+  <div class="version-footer" id="version-footer" style="position:fixed;bottom:calc(var(--safe-bottom) + 64px);left:8px;z-index:150;width:auto;max-width:320px;padding:0;text-align:left;display:none;pointer-events:none;">
     <div class="version-tag" onclick="document.getElementById('changelog').classList.toggle('open')" style="background:rgba(255,159,10,0.15);color:#FF9F0A;pointer-events:auto;">v2.0.7-dev</div>
     <div>MackTrak [DEV] · Built with 🦾</div>
     <div class="version-changelog" id="changelog" style="pointer-events:auto;">
