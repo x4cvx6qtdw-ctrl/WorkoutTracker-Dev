@@ -46,11 +46,11 @@
 
   #app { max-width: 430px; margin: 0 auto; min-height: 100vh; position: relative; }
 
-  /* ── Screens ── */
+  /* Screens */
   .screen { display: none; flex-direction: column; min-height: 100vh; }
   .screen.active { display: flex; }
 
-  /* ── Tab Bar ── */
+  /* Tab Bar */
   #tab-bar {
     position: fixed; bottom: 0; left: 50%; transform: translateX(-50%);
     width: 100%; max-width: 430px;
@@ -76,7 +76,7 @@
     width: 36px; height: 2px; background: #FF9F0A; border-radius: 1px;
   }
 
-  /* ── Home Screen ── */
+  /* Home Screen */
   #home-header {
     padding: calc(var(--safe-top) + 12px) 20px 16px;
     position: sticky; top: 0; z-index: 100;
@@ -89,7 +89,7 @@
   }
   .header-title { font-size: 32px; font-weight: 800; letter-spacing: -0.5px; line-height: 1.1; }
 
-  /* ── Week Scroller ── */
+  /* Week Scroller */
   #week-scroller {
     display: flex; gap: 8px;
     padding: 0 20px 20px;
@@ -118,8 +118,8 @@
   }
   .week-btn.selected .wk-num { color: #fff; }
 
-  /* ── Workout Cards ── */
-  #workout-list { padding: 0 16px; overflow-y: auto; flex: 1; padding-bottom: 90px; }
+  /* Workout Cards */
+  #workout-list { padding: 0 16px; overflow-y: auto; flex: 1; padding-bottom: 130px; }
   .day-label {
     font-size: 10px; font-weight: 700; color: #FF9F0A;
     text-transform: uppercase; letter-spacing: 2.5px; margin-bottom: 6px;
@@ -163,7 +163,7 @@
   .rest-card .rest-name { font-size: 17px; font-weight: 600; color: var(--text-secondary); }
   .rest-card .rest-sub { font-size: 13px; color: var(--text-tertiary); }
 
-  /* ── Workout Detail Screen ── */
+  /* Workout Detail Screen */
   #detail-header {
     padding: calc(var(--safe-top) + 8px) 20px 16px;
     position: sticky; top: 0; z-index: 100;
@@ -193,13 +193,12 @@
   }
   .detail-progress-fill { height: 100%; border-radius: 2px; transition: width 0.4s cubic-bezier(0.34,1.56,0.64,1); }
 
-  #exercise-list { flex: 1; overflow-y: auto; padding: 20px 16px 20px; }
+  #exercise-list { flex: 1; overflow-y: auto; padding: 20px 16px calc(var(--safe-bottom) + 160px); }
   .section-label {
     font-size: 12px; font-weight: 600; color: var(--text-tertiary);
     text-transform: uppercase; letter-spacing: 1.1px; margin-bottom: 12px;
   }
-
-  /* ── Exercise Cards ── */
+    /* Exercise Cards */
   .exercise-card {
     background: var(--card); border-radius: 16px; margin-bottom: 10px;
     overflow: hidden; border: 1px solid transparent;
@@ -299,7 +298,7 @@
   .weight-input:focus { border-color: #FF9F0A; background: rgba(255,159,10,0.12); color: #fff; }
   .weight-input.final-input:focus { border-color: #FF9F0A; }
 
-  /* ── Weight Tracker Screen ── */
+  /* Weight Tracker Screen */
   #weight-screen { overflow-y: auto; padding-bottom: 90px; flex: 1; }
   .wt-stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 0 16px 16px; }
   .stat-card {
@@ -335,8 +334,7 @@
     flex-shrink: 0;
   }
 
-
-  /* ── Progress History Panel ── */
+  /* Progress History Panel */
   .history-btn {
     display: flex; align-items: center; gap: 4px;
     font-size: 11px; font-weight: 600; color: var(--text-tertiary);
@@ -378,10 +376,10 @@
     color: #F5A623; border-radius: 3px; padding: 1px 4px; margin-left: 3px; font-weight: 700;
   }
 
-  /* ── Ghost placeholder (previous week hint) ── */
+  /* Ghost placeholder */
   .weight-input::placeholder { color: rgba(255,255,255,0.18); font-style: italic; }
 
-  /* ── Weight chart (body weight) ── */
+  /* Weight chart (body weight) */
   #wt-chart-wrap {
     margin: 0 16px 16px; background: var(--card);
     border-radius: 16px; padding: 16px; border: 1px solid var(--card-border);
@@ -392,8 +390,7 @@
   }
   #wt-chart-canvas { width: 100% !important; height: 120px !important; }
 
-
-  /* ── Food Screen ── */
+  /* Food Screen */
   #screen-food { overflow-y: auto; padding-bottom: 90px; flex: 1; flex-direction: column; }
   .food-header {
     padding: calc(var(--safe-top) + 12px) 20px 16px;
@@ -518,8 +515,7 @@
   }
   .deviation-note.visible { display: block; }
   .deviation-note:focus { border-color: #FF375F; }
-
-  /* Targets modal */
+    /* Targets modal */
   .targets-btn {
     margin: 0 16px 16px; width: calc(100% - 32px);
     background: rgba(255,255,255,0.06); border-radius: 14px;
@@ -576,7 +572,7 @@
   }
   .save-targets-btn:active { opacity: 0.8; }
 
-  /* ── Auth Screen ── */
+  /* Auth Screen */
   #screen-auth {
     display: flex; flex-direction: column; align-items: center;
     justify-content: center; min-height: 100vh; padding: 24px;
@@ -622,7 +618,8 @@
     color: #FF375F; font-size: 13px; text-align: center;
     margin-top: 12px; min-height: 18px; font-weight: 500;
   }
-  /* ── Profile badge ── */
+
+  /* Profile badge */
   .profile-badge {
     display: flex; align-items: center; gap: 8px; margin-top: 10px;
   }
@@ -644,7 +641,7 @@
   }
   .logout-btn:active { opacity: 0.6; }
 
-  /* ── Save / Complete Button ── */
+  /* Save / Complete Button */
   .save-workout-wrap {
     position: sticky; bottom: 0; left: 0; right: 0;
     padding: 12px 16px calc(var(--safe-bottom) + 60px);
@@ -678,7 +675,7 @@
   .check-icon { display: inline-block; }
   .save-workout-btn.complete .check-icon { animation: checkPop 0.4s cubic-bezier(0.34,1.56,0.64,1); }
 
-  /* ── Guest & Admin buttons ── */
+  /* Guest & Admin buttons */
   .auth-guest-btn {
     width: 100%; max-width: 340px; height: 48px; border-radius: 14px;
     background: rgba(255,159,10,0.12); border: 1px solid rgba(255,159,10,0.25);
@@ -688,8 +685,7 @@
   }
   .auth-guest-btn:active { opacity: 0.7; transform: scale(0.97); }
 
-
-  /* ── Admin Dashboard ── */
+  /* Admin Dashboard */
   #screen-admin { overflow-y: auto; padding-bottom: 90px; flex: 1; flex-direction: column; }
   .admin-header {
     padding: calc(var(--safe-top) + 12px) 20px 16px;
@@ -750,7 +746,7 @@
   }
   .admin-refresh-btn:active { opacity: 0.7; }
 
-  /* ── Admin Delete ── */
+  /* Admin Delete */
   .delete-user-btn {
     width: 100%; margin-top: 16px; padding: 12px; border-radius: 12px;
     background: rgba(255,59,48,0.1); border: 1px solid rgba(255,59,48,0.25);
@@ -779,7 +775,7 @@
     font-size: 14px; font-weight: 600; font-family: inherit; cursor: pointer; border: none;
   }
 
-  /* ── Archive styles ── */
+  /* Archive styles */
   .archive-user-btn {
     width: 100%; margin-top: 16px; padding: 12px; border-radius: 12px;
     background: rgba(255,159,10,0.1); border: 1px solid rgba(255,159,10,0.25);
@@ -825,7 +821,7 @@
   .user-card.archived { opacity: 0.7; border-color: rgba(255,159,10,0.2); }
   .user-card.archived .user-avatar { opacity: 0.5; }
 
-  /* ── Nutrition Lookup ── */
+  /* Nutrition Lookup */
   .lookup-row { display: flex; gap: 8px; margin-bottom: 12px; }
   .lookup-row .food-name-input { margin-bottom: 0; flex: 1; }
   .lookup-btn {
@@ -839,7 +835,7 @@
   .lookup-btn:disabled { opacity: 0.4; cursor: not-allowed; }
   .lookup-btn.loading { animation: pulse 1s ease infinite; }
 
-  /* ── Weight Save Button ── */
+  /* Weight Save Button */
   .wt-save-btn {
     width: 28px; height: 28px; border-radius: 8px;
     background: rgba(48,209,88,0.12); border: 1px solid rgba(48,209,88,0.3);
@@ -849,8 +845,7 @@
   }
   .wt-save-btn:active { background: rgba(48,209,88,0.3); transform: scale(0.9); }
   .wt-save-btn.saved { background: #30D158; color: #000; }
-
-  /* ── Program Builder ── */
+    /* Program Builder */
   .builder-overlay {
     display: none; position: fixed; inset: 0; background: #000;
     z-index: 500; overflow-y: auto; -webkit-overflow-scrolling: touch;
@@ -974,7 +969,7 @@
   .emoji-opt.selected { border-color: var(--blue); background: rgba(255,159,10,0.15); }
   .emoji-opt:active { transform: scale(0.9); }
 
-  /* ── Exercise Images ── */
+  /* Exercise Images */
   .ex-thumb {
     width: 44px; height: 44px; border-radius: 12px;
     object-fit: cover; flex-shrink: 0;
@@ -983,7 +978,7 @@
   }
   .ex-header-left { display: flex; align-items: center; gap: 12px; flex: 1; min-width: 0; }
 
-  /* ── Version Footer ── */
+  /* Version Footer */
   .version-footer {
     text-align: center; padding: 20px 16px 8px;
     font-size: 10px; color: rgba(255,255,255,0.15);
@@ -1002,7 +997,7 @@
   }
   .version-changelog.open { display: block; }
 
-  /* ── Progress Photos ── */
+  /* Progress Photos */
   .wt-photo-btn {
     width: 28px; height: 28px; border-radius: 8px;
     background: rgba(255,159,10,0.12); border: 1px solid rgba(255,159,10,0.3);
@@ -1054,7 +1049,7 @@
   }
   .photo-viewer-close:active { opacity: 0.6; }
 
-  /* ── Pose Grid ── */
+  /* Pose Grid */
   .pose-grid {
     display: flex; gap: 6px; padding: 8px 16px 12px;
     overflow-x: auto; -webkit-overflow-scrolling: touch;
@@ -1102,22 +1097,26 @@
     font-size: 14px; animation: pulse 1s ease infinite;
   }
 
-  /* ── PR Toast ── */
+  /* PR Toast: fully hidden until a PR fires (v2.0.7) */
   .pr-toast {
     position: fixed; top: calc(var(--safe-top) + 16px); left: 50%;
-    transform: translateX(-50%) translateY(-100px);
+    transform: translateX(-50%) translateY(-140px);
     z-index: 700; padding: 14px 24px; border-radius: 16px;
     background: linear-gradient(135deg, #FFD60A, #FF9F0A);
     color: #000; font-size: 15px; font-weight: 700;
     box-shadow: 0 8px 30px rgba(255,214,10,0.4);
     display: flex; align-items: center; gap: 10px;
-    transition: transform 0.4s cubic-bezier(0.34,1.56,0.64,1);
+    transition: transform 0.4s cubic-bezier(0.34,1.56,0.64,1), opacity 0.3s, visibility 0s linear 0.4s;
     pointer-events: none; white-space: nowrap;
+    opacity: 0; visibility: hidden;
   }
-  .pr-toast.show { transform: translateX(-50%) translateY(0); }
+  .pr-toast.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1; visibility: visible;
+    transition: transform 0.4s cubic-bezier(0.34,1.56,0.64,1), opacity 0.3s, visibility 0s;
+  }
   .pr-toast .pr-emoji { font-size: 24px; }
-
-  /* ── Rest Timer ── */
+    /* Rest Timer */
   .rest-timer-overlay {
     display: none; position: fixed; bottom: calc(var(--safe-bottom) + 70px);
     left: 50%; transform: translateX(-50%);
@@ -1148,13 +1147,13 @@
   }
   .rest-timer-btn:active { opacity: 0.6; }
 
-  /* ── Overload Suggestion ── */
+  /* Overload Suggestion */
   .overload-hint {
     font-size: 10px; color: #30D158; margin-top: 2px;
     font-weight: 600; font-style: italic;
   }
 
-  /* ── Set Timer Button ── */
+  /* Set Timer Button */
   .set-timer-btn {
     width: 32px; height: 32px; border-radius: 8px;
     background: rgba(255,159,10,0.1); border: 1px solid rgba(255,159,10,0.2);
@@ -1164,9 +1163,9 @@
   }
   .set-timer-btn:active { background: rgba(255,159,10,0.25); transform: scale(0.9); }
 
-  /* ── Cardio Logging ── */
+  /* Cardio Logging */
   .cardio-section {
-    margin: 0 16px 16px; background: rgba(255,159,10,0.04);
+    margin: 0 16px 120px; background: rgba(255,159,10,0.04);
     border-radius: 16px; overflow: hidden; border: 1px solid rgba(255,159,10,0.15);
   }
   .cardio-header {
@@ -1226,7 +1225,7 @@
   }
   .cardio-save-btn:active { opacity: 0.8; }
 
-  /* ── Daily Weigh-ins ── */
+  /* Daily Weigh-ins */
   .daily-grid {
     display: none; padding: 8px 16px 12px;
     background: rgba(255,159,10,0.03);
@@ -1278,13 +1277,13 @@
   .wt-expand-btn:active { transform: scale(0.9); }
   .wt-expand-btn.open { background: rgba(255,159,10,0.2); }
 
-  /* ── Weight Checkbox ── */
+  /* Weight Checkbox */
   .wt-check {
     width: 24px; height: 24px; accent-color: #30D158;
     cursor: pointer; flex-shrink: 0;
   }
 
-  /* ── Workout Timer ── */
+  /* Workout Timer */
   .workout-timer-start {
     padding: 5px 14px; border-radius: 8px;
     background: rgba(255,159,10,0.12); border: 1px solid rgba(255,159,10,0.25);
@@ -1304,7 +1303,7 @@
     background: #FF9F0A; animation: pulse 1.5s ease infinite;
   }
 
-  /* ── Body Measurements ── */
+  /* Body Measurements */
   .meas-section {
     margin: 16px 16px 0; background: rgba(255,159,10,0.04);
     border-radius: 16px; border: 1px solid rgba(255,159,10,0.1);
@@ -1342,7 +1341,7 @@
   .meas-detail-collapse { display: none; }
   .meas-detail-collapse.open { display: block; animation: slideIn 0.2s ease; }
 
-  /* ── Setup Wizard ── */
+  /* Setup Wizard */
   .wizard-overlay {
     display: none; position: fixed; inset: 0; z-index: 550;
     background: #000; overflow-y: auto;
@@ -1420,19 +1419,47 @@
   .set-save-btn:active { opacity: 0.7; }
   .set-save-btn.saved { background: rgba(48,209,88,0.15); border-color: rgba(48,209,88,0.3); color: #30D158; }
 
-  /* ── Animations ── */
+  /* Animations */
   @keyframes popIn {
     from { opacity: 0; transform: scale(0.95) translateY(8px); }
     to   { opacity: 1; transform: scale(1) translateY(0); }
   }
   .pop-in { animation: popIn 0.28s cubic-bezier(0.34,1.56,0.64,1) both; }
+
+  /* Wide screens (iPhone Duo inner display, tablets): v2.0.7 */
+  @media (min-width: 700px) {
+    #app { max-width: 1100px; }
+    #tab-bar { max-width: 1100px; }
+    .save-workout-wrap { max-width: 1100px; margin: 0 auto; }
+    #version-footer { max-width: 1100px !important; }
+    .rest-timer-overlay { max-width: 420px; }
+
+    #workout-list {
+      display: grid; grid-template-columns: 1fr 1fr;
+      column-gap: 16px; align-content: start;
+    }
+    #week-scroller { padding-left: 24px; padding-right: 24px; }
+
+    #exercise-list {
+      display: grid; grid-template-columns: 1fr 1fr;
+      column-gap: 14px; align-items: start;
+      padding-left: 24px; padding-right: 24px;
+    }
+    #exercise-list .section-label { grid-column: 1 / -1; }
+    .cardio-section { margin-left: 24px; margin-right: 24px; }
+  }
+
+  /* Keep content clear of the phone side panel on narrow screens: v2.0.7 */
+  @media (max-width: 699px) {
+    #home-header { padding-right: 76px; }
+    #week-scroller { padding-right: 76px; }
+  }
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-</head>
-<body>
+</head><body>
 <div id="app">
 
-  <!-- ── AUTH SCREEN ──────────────────────────── -->
+  <!-- AUTH SCREEN -->
   <div id="screen-auth">
     <div style="text-align:center;margin-bottom:8px;">
       <div style="position:relative;display:inline-block;">
@@ -1483,16 +1510,14 @@
     </div>
     <div style="font-size:11px;color:var(--text-tertiary);text-align:center;margin-top:8px;">Try 1 workout day free · Sign up for full access</div>
     <div id="auth-version" style="margin-top:24px;font-size:10px;color:rgba(255,255,255,0.12);text-align:center;">
-      <span style="background:rgba(255,159,10,0.15);color:#FF9F0A;padding:2px 8px;border-radius:6px;font-weight:600;letter-spacing:0.5px;">v2.0.6-dev</span>
+      <span style="background:rgba(255,159,10,0.15);color:#FF9F0A;padding:2px 8px;border-radius:6px;font-weight:600;letter-spacing:0.5px;">v2.0.7-dev</span>
       <div style="margin-top:4px;">MackTrak [DEV] · Built with 🦾</div>
     </div>
   </div>
 
-  <!-- ── HOME SCREEN ─────────────────────────── -->
+  <!-- HOME SCREEN -->
   <div id="screen-home" class="screen">
     <div id="home-header">
-      
-      
       <div style="text-align:center;margin:-4px 0 -8px;">
         <div style="position:relative;display:inline-block;">
           <svg viewBox="0 0 320 160" width="260" height="130" xmlns="http://www.w3.org/2000/svg">
@@ -1532,7 +1557,7 @@
     <div id="workout-list"></div>
   </div>
 
-  <!-- ── DETAIL SCREEN ───────────────────────── -->
+  <!-- DETAIL SCREEN -->
   <div id="screen-detail" class="screen">
     <div id="detail-header">
       <button class="back-btn" onclick="showHome()">‹ Back</button>
@@ -1560,7 +1585,7 @@
       </div>
     </div>
     <div id="exercise-list"></div>
-    <!-- ── Cardio (Optional) ── -->
+    <!-- Cardio (Optional) -->
     <div class="cardio-section" id="cardio-section">
       <div class="cardio-header" onclick="document.getElementById('cardio-section').classList.toggle('open')">
         <div style="display:flex;align-items:center;gap:10px;">
@@ -1601,10 +1626,9 @@
     </div>
   </div>
 
-  <!-- ── WEIGHT SCREEN ───────────────────────── -->
+  <!-- WEIGHT SCREEN -->
   <div id="screen-weight" class="screen">
     <div id="home-header" style="position:sticky;top:0;z-index:100;background:rgba(0,0,0,0.75);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:calc(var(--safe-top) + 12px) 20px 16px;">
-      
       <div class="header-title">Weight Log</div>
     </div>
     <div id="wt-stats" style="padding:16px 16px 0;"></div>
@@ -1619,17 +1643,13 @@
     </div>
     <div class="wt-list" id="wt-list" style="display:none;"></div>
     <div style="height:20px;"></div>
-  </div>
-
-  <!-- ── TAB BAR ─────────────────────────────── -->
-
-  <!-- ── PR Toast ── -->
+  </div>  <!-- PR Toast -->
   <div class="pr-toast" id="pr-toast">
     <span class="pr-emoji">🏆</span>
     <span id="pr-toast-text">New PR!</span>
   </div>
 
-  <!-- ── Rest Timer ── -->
+  <!-- Rest Timer -->
   <div class="rest-timer-overlay" id="rest-timer">
     <div>
       <div class="rest-timer-time" id="rest-timer-time">0:35</div>
@@ -1646,20 +1666,20 @@
     </div>
   </div>
 
-  <!-- ── Photo Viewer ── -->
+  <!-- Photo Viewer -->
   <div class="photo-viewer-overlay" id="photo-viewer" onclick="closePhotoViewer(event)">
     <button class="photo-viewer-close" onclick="closePhotoViewer()">✕</button>
     <img class="photo-viewer-img" id="photo-viewer-img" src="">
     <div class="photo-viewer-label" id="photo-viewer-label"></div>
   </div>
 
-  <!-- ── Setup Wizard ── -->
+  <!-- Setup Wizard -->
   <div class="wizard-overlay" id="setup-wizard">
     <div class="wizard-dots" id="wizard-dots" style="width:100%;"></div>
     <div id="wizard-content" style="width:100%;max-width:420px;"></div>
   </div>
 
-  <!-- ── Terms of Service ── -->
+  <!-- Terms of Service -->
   <div id="tos-modal" style="display:none;position:fixed;inset:0;z-index:600;background:rgba(0,0,0,0.95);overflow-y:auto;padding:60px 24px 40px;">
     <div style="max-width:600px;margin:0 auto;">
       <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;">
@@ -1681,11 +1701,18 @@
   </div>
   <style>.tos-open, #tos-modal.open { display: block !important; }</style>
 
-  <!-- ── Version Footer ── -->
-  <div class="version-footer" id="version-footer" style="position:fixed;bottom:60px;left:50%;transform:translateX(-50%);z-index:0;width:100%;max-width:430px;display:none;">
-    <div class="version-tag" onclick="document.getElementById('changelog').classList.toggle('open')" style="background:rgba(255,159,10,0.15);color:#FF9F0A;">v2.0.6-dev</div>
+  <!-- Version Footer (v2.0.7: moved to bottom edge, ignores taps except the tag) -->
+  <div class="version-footer" id="version-footer" style="position:fixed;bottom:2px;left:50%;transform:translateX(-50%);z-index:1;width:100%;max-width:430px;display:none;pointer-events:none;">
+    <div class="version-tag" onclick="document.getElementById('changelog').classList.toggle('open')" style="background:rgba(255,159,10,0.15);color:#FF9F0A;pointer-events:auto;">v2.0.7-dev</div>
     <div>MackTrak [DEV] · Built with 🦾</div>
-    <div class="version-changelog" id="changelog">
+    <div class="version-changelog" id="changelog" style="pointer-events:auto;">
+      <strong>v2.0.7-dev</strong> — Layout fixes<br>
+      • New PR banner now fully hidden until a PR fires<br>
+      • Save Workout button no longer covers the last set<br>
+      • Version tag moved out of the way of workout cards<br>
+      • Wide layout for the iPhone Duo inner display, two columns<br>
+      • Header clear of the outer screen side panel<br>
+      <br>
       <strong>v2.0.6-dev</strong> — Program Builder + Images<br>
       • Admin program builder (create/edit/delete programs)<br>
       • Day editor with emoji and color picker<br>
@@ -1707,7 +1734,7 @@
     </div>
   </div>
 
-  <!-- ── PROGRAM BUILDER ──────────────────────── -->
+  <!-- PROGRAM BUILDER -->
   <div class="builder-overlay" id="builder-overlay">
     <div class="builder-header">
       <button class="builder-back" id="builder-back-btn" onclick="builderBack()">‹ Back</button>
@@ -1734,13 +1761,9 @@
       <span class="tab-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L4 7v6c0 5.5 3.4 10.7 8 12 4.6-1.3 8-6.5 8-12V7l-8-5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       <span class="tab-label">Admin</span>
     </button>
-  </div>
-
-
-  <!-- ── FOOD SCREEN ────────────────────────────── -->
+  </div>  <!-- FOOD SCREEN -->
   <div id="screen-food" class="screen">
     <div class="food-header">
-      
       <div class="header-title">Nutrition</div>
     </div>
     <div class="food-date-strip" id="food-date-strip"></div>
@@ -1761,8 +1784,7 @@
     <div style="height:20px;"></div>
   </div>
 
-
-  <!-- ── ADMIN SCREEN ───────────────────────────── -->
+  <!-- ADMIN SCREEN -->
   <div id="screen-admin" class="screen">
     <div class="admin-header">
       <div class="header-eyebrow" style="color:rgba(255,159,10,0.5);">Performance Lab</div>
@@ -1805,7 +1827,7 @@
     <div id="admin-archived-list"></div>
   </div>
 
-  <!-- ── TARGETS MODAL ──────────────────────────── -->
+  <!-- TARGETS MODAL -->
   <div class="modal-overlay" id="targets-modal" onclick="closeTargetsIfOutside(event)">
     <div class="modal-sheet">
       <div class="modal-title">
@@ -1829,10 +1851,8 @@
     </div>
   </div>
 
-</div>
-
-<script>
-// ── Data ──────────────────────────────────────────────────────────────────────
+</div><script>
+// Data
 const WEEKS = 12;
 const SHOW_NUTRITION = true; // Set false in production to hide Nutrition tab
 const DAYS  = ['Day 1','Day 2','Day 3','Day 4','Day 5','Day 6','Day 7'];
@@ -1903,14 +1923,14 @@ const DEFAULT_WORKOUTS = [
 
 let WORKOUTS = [...DEFAULT_WORKOUTS];
 
-// ── Supabase Config ───────────────────────────────────────────────────────────
+// Supabase Config (DEV project)
 const SB_URL = 'https://gsxnvhnmbaicszvfgxnl.supabase.co';
 const SB_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdzeG52aG5tYmFpY3N6dmZneG5sIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODA5MzIwODEsImV4cCI6MjA5NjUwODA4MX0.2QdOAaBwj5YAzLpb1UOYkMqXcOVI25zwG23k7um5ndg';
 const sb = supabase.createClient(SB_URL, SB_KEY);
 
 let currentUser = null;
 
-// ── In-memory cache (keeps UI fast) ──────────────────────────────────────────
+// In-memory cache (keeps UI fast)
 const cache = {};
 function wKey(wid, ei, si, wk)  { return `${wid}_${ei}_${si}_${wk}`; }
 function rKey(wid, ei, si, wk)  { return `r_${wid}_${ei}_${si}_${wk}`; }
@@ -1918,7 +1938,7 @@ function bwKey(wk)               { return `bw_${wk}`; }
 function lsGet(k)               { return cache[k] ?? null; }
 function lsSet(k, v)            { cache[k] = v; }
 
-// ── Supabase fetch helper (uses user session token) ──────────────────────────
+// Supabase fetch helper (uses user session token)
 async function sbFetch(path, opts = {}) {
   try {
     if (isGuest) return null;
@@ -1939,7 +1959,7 @@ async function sbFetch(path, opts = {}) {
   } catch(e) { console.warn('sbFetch error:', e); return null; }
 }
 
-// ── Auth functions ────────────────────────────────────────────────────────────
+// Auth functions
 let authMode = 'login';
 
 function setAuthTab(mode) {
@@ -2006,8 +2026,6 @@ async function handleLogout() {
 
 let isGuest = false;
 function getWeeks() { return 12; }
-
-
 
 function guestLogin() {
   isGuest = true;
@@ -2085,7 +2103,7 @@ async function showApp() {
 
   await loadUserProgram();
   if (weekOffset > 0 && selectedWeek < weekOffset) selectedWeek = weekOffset;
-  
+
   // Auto-detect current week from logged data
   if (!isGuest && currentUser) {
     try {
@@ -2096,7 +2114,6 @@ async function showApp() {
         .limit(1);
       if (latestSet && latestSet.length > 0) {
         var latestWeek = latestSet[0].week;
-        // If they completed all sets for that week, move to next week
         selectedWeek = Math.min(latestWeek, 11);
       }
     } catch(e) { /* keep default */ }
@@ -2117,7 +2134,7 @@ async function showApp() {
   if (currentDetailWorkout) buildExerciseList(currentDetailWorkout);
 }
 
-// ── Load all data from Supabase into cache ────────────────────────────────────
+// Load all data from Supabase into cache
 async function loadAllData() {
   if (isGuest) return;
   showSyncIndicator('loading');
@@ -2158,12 +2175,10 @@ async function loadAllData() {
   hideSyncIndicator();
 }
 
-// ── Load user's assigned program from DB ──────────────────────────────────────
+// Load user's assigned program from DB
 async function loadUserProgram() {
   if (isGuest) return;
   try {
-    // Note: select('*') used so missing columns don't crash the query
-    // Get user's program_id from profile
     const { data: profile } = await sb.from('profiles').select('*').eq('id', currentUser.id).single();
     weekOffset = (profile && profile.week_offset) ? profile.week_offset : 0;
     if (currentUser && profile) {
@@ -2172,21 +2187,18 @@ async function loadUserProgram() {
     }
     if (!profile || !profile.program_id) return; // Use default
 
-    // Load program days
     const { data: days } = await sb.from('program_days')
       .select('*')
       .eq('program_id', profile.program_id)
       .order('day_number');
     if (!days || !days.length) return;
 
-    // Load all exercises for this program's days
     const dayIds = days.map(d => d.id);
     const { data: exercises } = await sb.from('program_exercises')
       .select('*')
       .in('day_id', dayIds)
       .order('exercise_order');
 
-    // Convert to app WORKOUTS format
     var newWorkouts = days.map(function(day) {
       if (day.is_rest) {
         return {
@@ -2212,14 +2224,13 @@ async function loadUserProgram() {
 
     WORKOUTS = newWorkouts;
 
-    // Update DAYS labels
     while (DAYS.length < WORKOUTS.length) DAYS.push('Day ' + (DAYS.length + 1));
   } catch(e) {
     console.warn('Program load error:', e);
   }
 }
 
-// ── Save workout set weight + reps ───────────────────────────────────────────
+// Save workout set weight + reps
 async function saveSetRemote(workout_id, exercise_index, set_index, week, weight, reps_done) {
   showSyncIndicator('saving');
   await sb.from('workout_sets').upsert({
@@ -2229,7 +2240,7 @@ async function saveSetRemote(workout_id, exercise_index, set_index, week, weight
   hideSyncIndicator();
 }
 
-// ── Save body weight ──────────────────────────────────────────────────────────
+// Save body weight
 async function saveBodyWeightRemote(week, weight) {
   showSyncIndicator('saving');
   await sb.from('body_weights').upsert({
@@ -2238,7 +2249,7 @@ async function saveBodyWeightRemote(week, weight) {
   hideSyncIndicator();
 }
 
-// ── Sync indicator dot ────────────────────────────────────────────────────────
+// Sync indicator dot
 function showSyncIndicator(mode) {
   let el = document.getElementById('sync-dot');
   if (!el) {
@@ -2256,16 +2267,14 @@ function hideSyncIndicator() {
   if (el) { el.style.background = '#30D158'; el.style.boxShadow = '0 0 8px #30D158'; setTimeout(() => { el.style.opacity = '0'; }, 1000); }
 }
 
-// ── State ─────────────────────────────────────────────────────────────────────
+// State
 let selectedWeek   = 0;
 var currentDetailWorkout = null;
 let weekOffset     = 0;
 let currentTab     = 'workouts';
-// currentWorkout merged into currentDetailWorkout
 
-// ── Init ──────────────────────────────────────────────────────────────────────
+// Init
 document.addEventListener('DOMContentLoaded', async () => {
-  // Check for existing session
   const { data: { session } } = await sb.auth.getSession();
   if (session?.user) {
     currentUser = session.user;
@@ -2274,13 +2283,11 @@ document.addEventListener('DOMContentLoaded', async () => {
     showAuthScreen();
   }
 
-  // Listen for auth state changes
   sb.auth.onAuthStateChange((event, session) => {
     if (event === 'SIGNED_OUT') { showAuthScreen(); }
   });
-});
-
-// ── Tab Switching ─────────────────────────────────────────────────────────────
+});<script>
+// Tab Switching
 function switchTab(tab) {
   if (isGuest && (tab === 'weight' || tab === 'food' || tab === 'admin')) {
     showGuestUpgrade(tab === 'weight' ? 'Weight Tracking' : 'Nutrition Tracking');
@@ -2317,7 +2324,7 @@ function showGuestUpgrade(feature) {
   `;
 }
 
-// ── Week Scroller ─────────────────────────────────────────────────────────────
+// Week Scroller
 function buildWeekScroller() {
   const el = document.getElementById('week-scroller');
   el.innerHTML = '';
@@ -2331,7 +2338,6 @@ function buildWeekScroller() {
     btn.onclick = () => selectWeek(w);
     el.appendChild(btn);
   }
-  // Scroll selected into view
   setTimeout(() => {
     const sel = el.querySelector('.selected');
     sel && sel.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
@@ -2353,7 +2359,7 @@ function selectWeek(w) {
   buildMeasurements();
 }
 
-// ── Workout List ──────────────────────────────────────────────────────────────
+// Workout List
 function buildWorkoutList() {
   const el = document.getElementById('workout-list');
   el.innerHTML = '';
@@ -2406,7 +2412,7 @@ function buildWorkoutList() {
   });
 }
 
-// ── Detail Screen ─────────────────────────────────────────────────────────────
+// Detail Screen
 function showDetail(wo) {
   currentDetailWorkout = wo;
   document.getElementById('screen-home').classList.remove('active');
@@ -2418,7 +2424,6 @@ function showDetail(wo) {
   document.getElementById('detail-title').textContent = wo.emoji + ' ' + wo.name;
 
   const badge = document.getElementById('detail-pct-badge');
-  // badge hidden
   document.getElementById('detail-pct').style.color = '#FF9F0A';
   document.getElementById('detail-progress-fill').style.background = 'linear-gradient(90deg,#FF9F0A,#CC7A00)';
 
@@ -2433,7 +2438,7 @@ function showHome() {
   stopWorkoutTimer();
   document.getElementById('screen-detail').classList.remove('active');
   document.getElementById('screen-home').classList.add('active');
-  buildWorkoutList(); // refresh progress
+  buildWorkoutList();
 }
 
 function buildExerciseList(wo) {
@@ -2447,7 +2452,6 @@ function buildExerciseList(wo) {
     card.className = 'exercise-card' + (allDone ? ' all-done' : '');
     card.style.setProperty('--ex-color', '#FF9F0A');
 
-    // Build set rows HTML
     let setRowsHtml = '';
     let foundActive = false;
     let isActiveSet = false;
@@ -2458,7 +2462,6 @@ function buildExerciseList(wo) {
       const isDone = storedWeight && storedReps;
       if (!isDone && !foundActive) { isActiveSet = true; foundActive = true; }
       else { isActiveSet = false; }
-      // Ghost: previous week's values as placeholder
       const prevWeek = selectedWeek > 0 ? selectedWeek - 1 : null;
       const ghostW = prevWeek !== null ? (lsGet(wKey(wo.id, ei, si, prevWeek)) || '') : '';
       const ghostR = prevWeek !== null ? (lsGet(rKey(wo.id, ei, si, prevWeek)) || '') : '';
@@ -2531,7 +2534,6 @@ function buildExerciseList(wo) {
       </div>
     `;
 
-    // History toggle button — injected into exercise-header
     const hdr = card.querySelector('.exercise-header');
     const histBtn = document.createElement('button');
     histBtn.className = 'history-btn';
@@ -2556,7 +2558,6 @@ function renderExHistory(card, wo, ei) {
   const tableEl = card.querySelector(`[id^="htable_"]`);
   const canvasEl = card.querySelector(`[id^="chart_"]`);
 
-  // Build per-week data for set 1 (representative set)
   const weekLabels = [], weightData = [], repsData = [];
   let maxWeight = 0;
   for (let i = 0; i < getWeeks(); i++) {
@@ -2569,10 +2570,8 @@ function renderExHistory(card, wo, ei) {
     if (wt && wt > maxWeight) maxWeight = wt;
   }
 
-  // ── Mini line chart ──
   drawLineChart(canvasEl, weekLabels, weightData, '#FF9F0A', 'lbs');
 
-  // ── History table (all sets, all weeks with data) ──
   const filledWeeks = weekLabels.map((_, idx) => {
     const w = weekOffset + idx;
     return Array.from({length: ex.sets}, (_, si) => lsGet(wKey(wo.id, ei, si, w)) || lsGet(rKey(wo.id, ei, si, w)))
@@ -2593,7 +2592,6 @@ function renderExHistory(card, wo, ei) {
 
   for (let si = 0; si < ex.sets; si++) {
     const isFinal = si === ex.sets - 1 && ex.sets > 1;
-    // Find PR weight across all weeks for this set
     const allWeights = Array.from({length: getWeeks()}, (_, i) => parseFloat(lsGet(wKey(wo.id, ei, si, weekOffset + i)))).filter(Boolean);
     const prWeight = allWeights.length ? Math.max(...allWeights) : null;
 
@@ -2638,22 +2636,18 @@ function saveSetField(input) {
   var si = parseInt(input.dataset.si);
   var type = input.dataset.type;
   var val = input.value;
-  
-  // Update in-memory cache (for progress tracking)
+
   if (type === 'weight') {
     lsSet(wKey(wid, ei, si, selectedWeek), val);
   } else {
     lsSet(rKey(wid, ei, si, selectedWeek), val);
   }
-  
-  // LAYER 1: Persist to real localStorage (survives page kill)
+
   var persistKey = 'set_' + wid + '_' + ei + '_' + si + '_' + type + '_w' + selectedWeek;
   localStorage.setItem(persistKey, val);
-  
-  // LAYER 2: Queue debounced Supabase sync
+
   queueSetSync(wid, ei, si, selectedWeek);
-  
-  // Update UI (check completion)
+
   var row = input.closest('.set-row');
   var inputs = row.querySelectorAll('.weight-input');
   var w = inputs[0]?.value;
@@ -2668,15 +2662,13 @@ function saveSetField(input) {
   refreshExerciseProgress(input);
 }
 
-// Pending sync queue
 var pendingSyncs = {};
 var syncTimers = {};
 
 function queueSetSync(wid, ei, si, week) {
   var key = wid + '_' + ei + '_' + si + '_' + week;
   pendingSyncs[key] = { wid: wid, ei: ei, si: si, week: week };
-  
-  // Debounce: sync 500ms after last keystroke
+
   if (syncTimers[key]) clearTimeout(syncTimers[key]);
   syncTimers[key] = setTimeout(function() {
     flushSetSync(key);
@@ -2686,12 +2678,12 @@ function queueSetSync(wid, ei, si, week) {
 async function flushSetSync(key) {
   var s = pendingSyncs[key];
   if (!s || isGuest) return;
-  
+
   var persistW = 'set_' + s.wid + '_' + s.ei + '_' + s.si + '_weight_w' + s.week;
   var persistR = 'set_' + s.wid + '_' + s.ei + '_' + s.si + '_reps_w' + s.week;
   var weight = localStorage.getItem(persistW) || '';
   var reps = localStorage.getItem(persistR) || '';
-  
+
   if (!currentUser || !currentUser.id) return;
   try {
     await sb.from('workout_sets').upsert({
@@ -2703,32 +2695,29 @@ async function flushSetSync(key) {
       weight: weight,
       reps_done: reps
     }, { onConflict: 'user_id,workout_id,exercise_index,set_index,week' });
-    
+
     showSyncIndicator('saved');
   } catch(e) {
     console.error('Sync failed:', e.message, 'Data:', {wid: s.wid, ei: s.ei, si: s.si, week: s.week, weight, reps});
-    // Keep in pendingSyncs for retry on visibilitychange
     return;
   }
-  
+
   delete pendingSyncs[key];
   delete syncTimers[key];
 }
 
-// Flush ALL pending saves (called before page dies)
 async function flushAllPending() {
   var keys = Object.keys(pendingSyncs);
   if (keys.length === 0) return;
-  
+
   var promises = keys.map(function(key) {
     if (syncTimers[key]) clearTimeout(syncTimers[key]);
     return flushSetSync(key);
   });
-  
+
   await Promise.all(promises);
 }
 
-// LAYER 2: Save before page dies (visibilitychange + beforeunload)
 document.addEventListener('visibilitychange', function() {
   if (document.hidden) {
     flushAllPending();
@@ -2743,7 +2732,6 @@ window.addEventListener('pagehide', function() {
   flushAllPending();
 });
 
-// Restore set values from localStorage on exercise open
 function restoreSetsFromCache(wo) {
   if (!wo || !wo.exercises) return;
   wo.exercises.forEach(function(ex, ei) {
@@ -2752,11 +2740,10 @@ function restoreSetsFromCache(wo) {
       var pRKey = 'set_' + wo.id + '_' + ei + '_' + si + '_reps_w' + selectedWeek;
       var cachedW = localStorage.getItem(pWKey);
       var cachedR = localStorage.getItem(pRKey);
-      
+
       if (cachedW !== null && cachedW) {
         var input = document.querySelector('[data-wid="' + wo.id + '"][data-ei="' + ei + '"][data-si="' + si + '"][data-type="weight"]');
         if (input && !input.value) input.value = cachedW;
-        // Also restore to in-memory cache for progress
         lsSet(wKey(wo.id, ei, si, selectedWeek), cachedW);
       }
       if (cachedR !== null && cachedR) {
@@ -2766,26 +2753,24 @@ function restoreSetsFromCache(wo) {
       }
     }
   });
-  // Update progress after restore
   updateDetailProgress(wo);
 }
 
 function refreshExerciseProgress(input) {
   var card = input.closest('.exercise-card');
   if (!card) return;
-  
-  // Count completed sets directly from DOM inputs
+
   var setRows = card.querySelectorAll('.set-row');
   var totalSets = setRows.length;
   var completed = 0;
   var foundNext = false;
-  
+
   setRows.forEach(function(row) {
     var inputs = row.querySelectorAll('.weight-input');
     var hasW = inputs[0] && inputs[0].value && inputs[0].value !== '';
     var hasR = inputs[1] && inputs[1].value && inputs[1].value !== '';
     var isDone = hasW && hasR;
-    
+
     row.classList.remove('active-set', 'done-set');
     if (isDone) {
       completed++;
@@ -2795,7 +2780,7 @@ function refreshExerciseProgress(input) {
       foundNext = true;
     }
   });
-  
+
   var allDone = completed === totalSets;
   var pill = card.querySelector('.ex-progress-pill');
   if (pill) {
@@ -2813,7 +2798,6 @@ function refreshExerciseProgress(input) {
 }
 
 function updateDetailProgress(wo) {
-  // Count from DOM for real-time accuracy
   var allSetRows = document.querySelectorAll('#screen-detail .set-row');
   var total = allSetRows.length;
   var completed = 0;
@@ -2849,9 +2833,8 @@ function updateSaveButton(total, completed) {
 
 function saveAndExit() {
   showHome();
-}
-
-// ── Weight Tracker ────────────────────────────────────────────────────────────
+}<script>
+// Weight Tracker
 function buildWeightTracker() {
   const el = document.getElementById('wt-list');
   el.innerHTML = '';
@@ -2888,7 +2871,6 @@ function buildWeightTracker() {
     `;
     el.appendChild(row);
 
-    // Daily weigh-in grid (hidden by default)
     const dailyGrid = document.createElement('div');
     dailyGrid.id = 'daily-grid-' + w;
     dailyGrid.className = 'daily-grid';
@@ -2903,13 +2885,11 @@ function buildWeightTracker() {
           '<input type="checkbox" class="wt-check" onchange="saveDailyWeight(' + w + ',' + di + ',this)" ' + (dVal ? 'checked' : '') + '>' +
         '</div>';
       }).join('');
-    // Auto-expand daily grid for current week
     dailyGrid.classList.add('open');
     var expandBtn = document.getElementById('expand-btn-' + w);
     if (expandBtn) { expandBtn.classList.add('open'); expandBtn.textContent = '▴'; }
     el.appendChild(dailyGrid);
 
-    // Pose grid (hidden by default)
     const poseRow = document.createElement('div');
     poseRow.id = 'pose-grid-' + w;
     poseRow.className = 'pose-grid';
@@ -2927,7 +2907,6 @@ function buildWeightTracker() {
 }
 
 function saveBodyWeight(input) {
-  // Only update cache on input, don't rebuild or save yet
   const w   = parseInt(input.getAttribute('data-week'));
   lsSet(bwKey(w), input.value);
 }
@@ -2939,7 +2918,6 @@ function confirmSaveWeight(cb, weekIdx) {
   lsSet(bwKey(weekIdx), val);
   saveBodyWeightRemote(weekIdx, val);
 
-  // If unchecked, clear the value
   if (!cb.checked) {
     input.value = '';
     lsSet(bwKey(weekIdx), '');
@@ -2973,8 +2951,7 @@ function updateWeightDeltas() {
 function updateWeightStats() {
   var statsEl = document.getElementById('wt-stats');
   if (!statsEl) return;
-  
-  // Gather all weekly weights
+
   var weekWeights = [];
   var weekLabels = [];
   for (var i = 0; i < getWeeks(); i++) {
@@ -2985,8 +2962,7 @@ function updateWeightStats() {
       weekLabels.push('W' + (w + 1));
     }
   }
-  
-  // Gather daily weights for current week
+
   var dayLabels = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
   var dailyWeights = [];
   var dailyLabels = [];
@@ -2997,12 +2973,10 @@ function updateWeightStats() {
       dailyLabels.push(dayLabels[d]);
     }
   }
-  
-  // Prioritize weekly trend when 2+ weeks exist, fall back to daily for single week
+
   var chartWeights = weekWeights.length >= 2 ? weekWeights : (dailyWeights.length >= 2 ? dailyWeights : weekWeights);
   var chartLabels = weekWeights.length >= 2 ? weekLabels : (dailyWeights.length >= 2 ? dailyLabels : weekLabels);
-  
-  // All weights for stats (combine all daily entries across weeks)
+
   var allWeights = [];
   for (var wi = 0; wi < getWeeks(); wi++) {
     var wk = weekOffset + wi;
@@ -3013,19 +2987,19 @@ function updateWeightStats() {
     var wv = parseFloat(lsGet(bwKey(wk)));
     if (wv > 0 && allWeights.indexOf(wv) === -1) allWeights.push(wv);
   }
-  
+
   if (allWeights.length < 1) {
     statsEl.innerHTML = '<div style="color:var(--text-tertiary);font-size:13px;padding:16px;">Log your first weigh-in</div>';
     return;
   }
-  
+
   var first = allWeights[0];
   var last = allWeights[allWeights.length - 1];
   var change = (last - first).toFixed(1);
   var peak = Math.max.apply(null, allWeights).toFixed(1);
   var low = Math.min.apply(null, allWeights).toFixed(1);
   var chartTitle = weekWeights.length >= 2 ? 'Weekly Trend' : (dailyWeights.length >= 2 ? 'Week ' + (selectedWeek + 1) + ' Daily Trend' : 'Weekly Trend');
-  
+
   statsEl.innerHTML =
     '<div class="section-label" style="padding-bottom:8px">' + chartTitle + '</div>' +
     '<div style="background:rgba(255,159,10,0.04);border-radius:16px;border:1px solid rgba(255,159,10,0.1);padding:16px;margin-bottom:12px;">' +
@@ -3049,7 +3023,7 @@ function updateWeightStats() {
         '</div>' +
       '</div>' +
     '</div>';
-  
+
   setTimeout(function() {
     var canvas = document.getElementById('wt-stats-chart');
     if (canvas && chartWeights.length >= 2) {
@@ -3069,30 +3043,28 @@ function drawLineChart(canvas, labels, data, color, unit) {
   var W = rect.width;
   var H = rect.height;
   ctx.clearRect(0, 0, W, H);
-  
+
   var pad = { top: 10, right: 10, bottom: 24, left: 40 };
   var plotW = W - pad.left - pad.right;
   var plotH = H - pad.top - pad.bottom;
-  
+
   var min = Math.min.apply(null, data);
   var max = Math.max.apply(null, data);
   var range = max - min || 1;
   min -= range * 0.1;
   max += range * 0.1;
   range = max - min;
-  
+
   function x(i) { return pad.left + (i / (data.length - 1)) * plotW; }
   function y(v) { return pad.top + plotH - ((v - min) / range) * plotH; }
-  
-  // Grid lines
+
   ctx.strokeStyle = 'rgba(255,255,255,0.06)';
   ctx.lineWidth = 1;
   for (var g = 0; g < 4; g++) {
     var gy = pad.top + (plotH / 3) * g;
     ctx.beginPath(); ctx.moveTo(pad.left, gy); ctx.lineTo(W - pad.right, gy); ctx.stroke();
   }
-  
-  // Fill under line
+
   ctx.beginPath();
   ctx.moveTo(x(0), y(data[0]));
   for (var i = 1; i < data.length; i++) ctx.lineTo(x(i), y(data[i]));
@@ -3104,8 +3076,7 @@ function drawLineChart(canvas, labels, data, color, unit) {
   grad.addColorStop(1, color + '05');
   ctx.fillStyle = grad;
   ctx.fill();
-  
-  // Line
+
   ctx.beginPath();
   ctx.moveTo(x(0), y(data[0]));
   for (var j = 1; j < data.length; j++) ctx.lineTo(x(j), y(data[j]));
@@ -3113,8 +3084,7 @@ function drawLineChart(canvas, labels, data, color, unit) {
   ctx.lineWidth = 2.5;
   ctx.lineJoin = 'round';
   ctx.stroke();
-  
-  // Dots
+
   for (var k = 0; k < data.length; k++) {
     ctx.beginPath();
     ctx.arc(x(k), y(data[k]), 3.5, 0, Math.PI * 2);
@@ -3125,16 +3095,14 @@ function drawLineChart(canvas, labels, data, color, unit) {
     ctx.fillStyle = '#000';
     ctx.fill();
   }
-  
-  // Labels
+
   ctx.fillStyle = 'rgba(255,255,255,0.3)';
   ctx.font = '10px -apple-system, sans-serif';
   ctx.textAlign = 'center';
   for (var l = 0; l < labels.length; l++) {
     ctx.fillText(labels[l], x(l), H - 4);
   }
-  
-  // Y-axis labels
+
   ctx.textAlign = 'right';
   ctx.fillStyle = 'rgba(255,255,255,0.25)';
   for (var m = 0; m < 4; m++) {
@@ -3156,7 +3124,7 @@ function drawBodyWeightChart() {
   drawLineChart(canvas, labels, data, '#FF9F0A', 'lbs');
 }
 
-// ── Helpers ───────────────────────────────────────────────────────────────────
+// Helpers
 function getProgress(wo, week) {
   if (!wo.exercises) return { total: 0, completed: 0 };
   let total = 0, completed = 0;
@@ -3177,10 +3145,7 @@ function getExProgress(wid, ei, sets, week) {
   return { completed };
 }
 
-// ════════════════════════════════════════════════════════════
 // FOOD / NUTRITION MODULE
-// ════════════════════════════════════════════════════════════
-
 const MEALS = [
   { name: 'Meal 1', time: '10:00 AM' },
   { name: 'Meal 2', time: '1:00 PM'  },
@@ -3188,16 +3153,14 @@ const MEALS = [
   { name: 'Meal 4', time: '7:00 PM'  },
 ];
 
-// Food key helpers
 function foodDayKey(weekIdx, dayIdx) { return `fd_${weekIdx}_${dayIdx}`; }
 function foodKey(dayKey, mealIdx)    { return `food_${dayKey}_${mealIdx}`; }
 function waterKey(dayKey)            { return `water_${dayKey}`; }
 
 let foodWeek = 0;
-let foodDay  = 0;  // 0-6
+let foodDay  = 0;
 let targetsModalDayType = 'training';
 
-// ── Build food screen ─────────────────────────────────────────
 function buildFoodScreen() {
   buildFoodDateStrip();
   buildMealCards();
@@ -3332,16 +3295,13 @@ function saveMealFieldByIndex(mi) {
   const data = { name, cal, protein, carbs, fats, deviation, dev_note };
   lsSet(fkey, JSON.stringify(data));
 
-  // Update calorie badge
   const badge = card.querySelector('.meal-cal-badge');
   const hasCal = cal && parseFloat(cal) > 0;
   badge.textContent = hasCal ? Math.round(parseFloat(cal)) + ' cal' : '— cal';
   badge.classList.toggle('empty', !hasCal);
 
-  // Save to Supabase
   saveFoodLogRemote(dayKey, mi, data);
 
-  // Refresh summary
   buildMacroSummary();
 }
 
@@ -3362,7 +3322,6 @@ async function saveFoodLogRemote(day_key, meal_idx, data) {
   hideSyncIndicator();
 }
 
-// ── Macro summary bars ────────────────────────────────────────
 function buildMacroSummary() {
   const dayKey = foodDayKey(selectedWeek, foodDay);
   let totals = { cal:0, protein:0, carbs:0, fats:0 };
@@ -3376,8 +3335,7 @@ function buildMacroSummary() {
     totals.fats    += parseFloat(d.fats    || 0);
   });
 
-  // Get targets (training or rest day)
-  const isTraining = ![3].includes(foodDay); // day 4 = rest
+  const isTraining = ![3].includes(foodDay);
   const tKey   = lsGet('target_fixed') ? 'fixed' : (isTraining ? 'training' : 'rest');
   const tRaw   = lsGet('target_' + tKey) || lsGet('target_training');
   const targets = tRaw ? JSON.parse(tRaw) : {};
@@ -3406,7 +3364,6 @@ function buildMacroSummary() {
   }).join('');
 }
 
-// ── Water tracker ─────────────────────────────────────────────
 function buildWaterTracker() {
   const dayKey  = foodDayKey(selectedWeek, foodDay);
   const stored  = parseInt(lsGet(waterKey(dayKey))) || 0;
@@ -3441,7 +3398,6 @@ async function saveWaterRemote(day_key, cups) {
   hideSyncIndicator();
 }
 
-// ── Targets modal ─────────────────────────────────────────────
 function openTargets() {
   document.getElementById('targets-modal').classList.add('open');
   loadTargetFields(targetsModalDayType);
@@ -3491,17 +3447,11 @@ async function saveTargetsRemote(t) {
   }, { onConflict: 'user_id,day_type' });
   hideSyncIndicator();
 }
-
-// ════════════════════════════════════════════════════════════
+</script>
+<script>
 // ADMIN DASHBOARD
-// ════════════════════════════════════════════════════════════
-
 const AVATAR_COLORS = ['#0A84FF','#FF9F0A','#30D158','#BF5AF2','#FF375F','#FF6B35','#5E5CE6','#AC8E68'];
 const ADMIN_UID = '2ae20d9d-bb13-4f41-ad23-e9ceccb5496d';
-
-// ════════════════════════════════════════════════════════════
-// PASSWORD RESET
-// ════════════════════════════════════════════════════════════
 
 async function showResetPassword() {
   var email = document.getElementById('auth-email').value.trim();
@@ -3515,10 +3465,6 @@ async function showResetPassword() {
   } catch(e) { alert('Error sending reset email.'); }
 }
 
-// ════════════════════════════════════════════════════════════
-// CLIENT INVITE SYSTEM
-// ════════════════════════════════════════════════════════════
-
 async function generateInviteLink() {
   if (!currentUser) return;
   var token = Math.random().toString(36).substr(2) + Date.now().toString(36);
@@ -3529,7 +3475,7 @@ async function generateInviteLink() {
   hideSyncIndicator();
   if (error) { alert('Error creating invite.'); return; }
   var link = window.location.origin + window.location.pathname + '?invite=' + token;
-  
+
   if (navigator.clipboard) {
     navigator.clipboard.writeText(link);
     alert('Invite link copied to clipboard!\n\nShare this with your client:\n' + link);
@@ -3542,28 +3488,21 @@ async function checkInviteToken() {
   var params = new URLSearchParams(window.location.search);
   var token = params.get('invite');
   if (!token || !currentUser || currentUser.role === 'master_admin' || currentUser.role === 'trainer') return;
-  
+
   var { data } = await sb.from('invite_tokens')
     .select('trainer_id,used,expires_at')
     .eq('token', token)
     .single();
-  
+
   if (!data || data.used) return;
   if (new Date(data.expires_at) < new Date()) return;
-  
-  // Assign client to trainer
+
   await sb.from('profiles').update({ trainer_id: data.trainer_id }).eq('id', currentUser.id);
   await sb.from('invite_tokens').update({ used: true }).eq('token', token);
-  
-  // Clean URL
+
   window.history.replaceState({}, '', window.location.pathname);
   currentUser.trainer_id = data.trainer_id;
-}
-
-// ════════════════════════════════════════════════════════════
-// MULTI-TENANT ADMIN
-// ════════════════════════════════════════════════════════════
-
+}<script>
 async function loadAdminData() {
   const listEl     = document.getElementById('admin-user-list');
   const archListEl = document.getElementById('admin-archived-list');
@@ -3587,7 +3526,6 @@ async function loadAdminData() {
     const active = filtered.filter(p => !p.archived_at);
     const archived = filtered.filter(p => p.archived_at);
 
-    // Auto-purge users archived > 30 days
     for (const au of archived) {
       const days = Math.floor((Date.now() - new Date(au.archived_at).getTime()) / 86400000);
       if (days >= 30) await sb.rpc('purge_user', { target_user_id: au.id });
@@ -3614,7 +3552,6 @@ async function loadAdminData() {
       archTitle.style.display = 'none';
     }
 
-    // Populate program dropdowns
     await populateProgramDropdowns();
   } catch(e) {
     console.warn('Admin error:', e);
@@ -3673,7 +3610,6 @@ function buildUserCard(profile, idx, allSets, allBW, allFood, isArchived) {
         '</div>' +
       '</div>';
   } else {
-    // Program assignment
     actionsHtml =
       '<div style="margin-bottom:12px;"><div class="user-detail-label">Assign Program</div>' +
       '<select style="width:100%;height:38px;border-radius:10px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);color:#fff;font-size:13px;padding:0 10px;font-family:inherit;outline:none;" id="prog-select-' + uid + '">' +
@@ -3681,7 +3617,7 @@ function buildUserCard(profile, idx, allSets, allBW, allFood, isArchived) {
       '</select>' +
       '<button class="prog-save-btn" data-uid="' + uid + '" onclick="saveProgram(this)" style="margin-top:8px;width:100%;padding:10px;border-radius:10px;background:linear-gradient(135deg,#FF9F0A,#CC7A00);color:#000;font-size:13px;font-weight:700;font-family:inherit;cursor:pointer;border:none;">Save Program</button>' +
       '</div>' +
-      (currentUser.role === 'master_admin' ? 
+      (currentUser.role === 'master_admin' ?
         '<div style="margin-bottom:10px;display:flex;gap:8px;">' +
           '<button onclick="promoteToTrainer(\'' + uid + '\')" style="flex:1;padding:8px;border-radius:8px;background:rgba(255,159,10,0.08);border:1px solid rgba(255,159,10,0.2);color:#FF9F0A;font-size:11px;font-weight:600;font-family:inherit;cursor:pointer;">' + (profile.role === 'trainer' ? 'Demote to Client' : 'Promote to Trainer') + '</button>' +
           '<button onclick="assignToTrainer(\'' + uid + '\')" style="flex:1;padding:8px;border-radius:8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);color:var(--text-secondary);font-size:11px;font-weight:600;font-family:inherit;cursor:pointer;">Assign Trainer</button>' +
@@ -3758,7 +3694,7 @@ function buildUserCard(profile, idx, allSets, allBW, allFood, isArchived) {
   return card;
 }
 
-// ── Program assignment ─────────────────────────────────────────────────────────
+// Program assignment
 var allPrograms = [];
 
 async function loadProgramList() {
@@ -3771,7 +3707,6 @@ async function populateProgramDropdowns() {
   var selects = document.querySelectorAll('[id^="prog-select-"]');
   selects.forEach(function(sel) {
     var uid = sel.id.replace('prog-select-', '');
-    // Keep the first option (default)
     while (sel.options.length > 1) sel.remove(1);
     allPrograms.sort(function(a,b) { return (a.name||'').localeCompare(b.name||''); }).forEach(function(p) {
       var opt = document.createElement('option');
@@ -3779,7 +3714,6 @@ async function populateProgramDropdowns() {
       opt.textContent = p.name;
       sel.appendChild(opt);
     });
-    // Set current value from profile
     var card = document.getElementById('user-card-' + uid);
     var progId = card ? card.getAttribute('data-program-id') : '';
     if (progId) sel.value = progId;
@@ -3822,19 +3756,18 @@ function saveProgram(btn) {
 
 async function assignProgram(uid, programId, btn) {
   showSyncIndicator('saving');
-  
+
   var updateData = { program_id: programId || null, week_offset: 0 };
-  
+
   var { error } = await sb.from('profiles').update(updateData).eq('id', uid);
-  
+
   hideSyncIndicator();
-  
+
   if (error) {
     alert('Error assigning program: ' + error.message);
     return;
   }
-  
-  // Visual confirmation
+
   if (!btn) return;
   btn.textContent = '✓ Saved';
   btn.style.background = 'rgba(48,209,88,0.8)';
@@ -3842,8 +3775,7 @@ async function assignProgram(uid, programId, btn) {
     btn.textContent = 'Save Program';
     btn.style.background = 'linear-gradient(135deg,#FF9F0A,#CC7A00)';
   }, 2000);
-  
-  // If assigning to self, reload program
+
   if (uid === currentUser.id) {
     await loadUserProgram();
     buildWorkoutList();
@@ -3897,8 +3829,7 @@ async function executePurge(uid) {
   } else { btn.textContent = 'Failed'; setTimeout(function(){ btn.textContent = 'Yes, Purge'; btn.disabled = false; }, 2000); }
 }
 
-
-// ── Nutrition Lookup (API-Ninjas) ────────────────────────────────────────────
+// Nutrition Lookup (API-Ninjas)
 const NINJA_KEY = '7WebtWIUH7ahNo4NpWu3G18MFiD1s2rxRZuxur6K';
 
 async function lookupNutrition(mi) {
@@ -3927,7 +3858,6 @@ async function lookupNutrition(mi) {
         totals.fats    += item.fat_total_g || 0;
       });
 
-      // Fill in the fields
       var calField = card.querySelector('[data-field="cal"]');
       var proField = card.querySelector('[data-field="protein"]');
       var carbField = card.querySelector('[data-field="carbs"]');
@@ -3938,7 +3868,6 @@ async function lookupNutrition(mi) {
       carbField.value = Math.round(totals.carbs);
       fatField.value  = Math.round(totals.fats);
 
-      // Trigger save
       saveMealFieldByIndex(mi);
 
       btn.textContent = '✓';
@@ -3964,12 +3893,9 @@ async function lookupNutrition(mi) {
   btn.disabled = false;
   btn.classList.remove('loading');
 }
-
-// ════════════════════════════════════════════════════════════
+</script><script>
 // PROGRAM BUILDER
-// ════════════════════════════════════════════════════════════
-
-var builderStack = []; // navigation stack
+var builderStack = [];
 var builderPrograms = [];
 var builderCurrentProg = null;
 var builderCurrentDay = null;
@@ -4010,7 +3936,6 @@ function builderBack() {
 
 async function builderSave() {}
 
-// ── Program List ──────────────────────────────────────────
 async function renderProgramList() {
   document.getElementById('builder-title').textContent = 'Programs';
   document.getElementById('builder-back-btn').textContent = '✕ Close';
@@ -4047,7 +3972,6 @@ async function createNewProgram() {
   openProgramEditor(data.id);
 }
 
-// ── Program Editor ────────────────────────────────────────
 async function openProgramEditor(progId) {
   builderCurrentProg = builderPrograms.find(function(p) { return p.id === progId; });
   if (!builderCurrentProg) {
@@ -4079,7 +4003,6 @@ function renderProgramEditor() {
 
   html += '<div class="builder-section"><div class="builder-label">Days (' + builderDays.length + ')</div>';
   builderDays.forEach(function(d) {
-    var exCount = '...';
     html += '<div class="builder-card" onclick="openDayEditor(\'' + d.id + '\')">' +
       '<div class="builder-card-icon">' + (d.emoji || '🏋️') + '</div>' +
       '<div class="builder-card-info">' +
@@ -4136,7 +4059,6 @@ async function deleteProgram(progId) {
   renderProgramList();
 }
 
-// ── Day Editor ────────────────────────────────────────────
 async function openDayEditor(dayId) {
   builderCurrentDay = builderDays.find(function(d) { return d.id === dayId; });
   var { data } = await sb.from('program_exercises').select('*').eq('day_id', dayId).order('exercise_order');
@@ -4234,7 +4156,6 @@ async function saveDayDetails() {
   }
   await sb.from('program_days').update(update).eq('id', d.id);
 
-  // Save all exercise changes
   for (var i = 0; i < builderExercises.length; i++) {
     var ex = builderExercises[i];
     await sb.from('program_exercises').update({
@@ -4272,7 +4193,6 @@ async function deleteExercise(idx) {
   var ex = builderExercises[idx];
   await sb.from('program_exercises').delete().eq('id', ex.id);
   builderExercises.splice(idx, 1);
-  // Re-order remaining
   for (var i = 0; i < builderExercises.length; i++) {
     await sb.from('program_exercises').update({ exercise_order: i + 1 }).eq('id', builderExercises[i].id);
     builderExercises[i].exercise_order = i + 1;
@@ -4284,7 +4204,6 @@ async function deleteDay(dayId) {
   if (!confirm('Delete this day and all its exercises?')) return;
   await sb.from('program_days').delete().eq('id', dayId);
   builderDays = builderDays.filter(function(d) { return d.id !== dayId; });
-  // Re-number remaining days
   for (var i = 0; i < builderDays.length; i++) {
     await sb.from('program_days').update({ day_number: i + 1 }).eq('id', builderDays[i].id);
     builderDays[i].day_number = i + 1;
@@ -4293,20 +4212,15 @@ async function deleteDay(dayId) {
   renderProgramEditor();
 }
 
-// ════════════════════════════════════════════════════════════
 // PR NOTIFICATIONS
-// ════════════════════════════════════════════════════════════
-
 function checkForPR(wid, ei, si, week, weight) {
   if (!weight || isNaN(parseFloat(weight))) return;
   var currentW = parseFloat(weight);
   var prevMax = 0;
-  // Check all previous weeks for this exercise + set
   for (var w = 0; w < week; w++) {
     var prev = parseFloat(lsGet(wKey(wid, ei, si, w)));
     if (prev && prev > prevMax) prevMax = prev;
   }
-  // Also check other sets in previous weeks for this exercise
   if (prevMax === 0) {
     var wo = WORKOUTS.find(function(x) { return x.id === wid; });
     if (wo && wo.exercises && wo.exercises[ei]) {
@@ -4333,14 +4247,10 @@ function showPRToast(newW, oldW) {
   prToastTimeout = setTimeout(function() {
     toast.classList.remove('show');
   }, 3000);
-  // Vibrate if supported
   if (navigator.vibrate) navigator.vibrate([100, 50, 100]);
 }
 
-// ════════════════════════════════════════════════════════════
 // REST TIMER
-// ════════════════════════════════════════════════════════════
-
 var restTimerInterval = null;
 var restTimerRemaining = 0;
 var restTimerTotal = 0;
@@ -4357,7 +4267,6 @@ function startRestTimer(seconds) {
     updateRestTimerDisplay();
     if (restTimerRemaining <= 0) {
       cancelRestTimer();
-      // Vibrate and flash
       if (navigator.vibrate) navigator.vibrate([200, 100, 200, 100, 200]);
       var el2 = document.getElementById('rest-timer');
       el2.classList.add('active');
@@ -4414,13 +4323,9 @@ function detectRestTime(exerciseNote) {
   return 60;
 }
 
-// ════════════════════════════════════════════════════════════
 // PROGRESSIVE OVERLOAD SUGGESTIONS
-// ════════════════════════════════════════════════════════════
-
 function getOverloadSuggestion(wid, ei, si, week) {
   if (week === 0) return '';
-  // Find the most recent previous week with data for this set
   for (var w = week - 1; w >= 0; w--) {
     var prevW = lsGet(wKey(wid, ei, si, w));
     var prevR = lsGet(rKey(wid, ei, si, w));
@@ -4432,11 +4337,8 @@ function getOverloadSuggestion(wid, ei, si, week) {
   }
   return '';
 }
-
-// ════════════════════════════════════════════════════════════
+</script><script>
 // SETUP WIZARD
-// ════════════════════════════════════════════════════════════
-
 var wizardStep = 0;
 var wizardData = { days: 0, equipment: '', programId: '' };
 var wizardPrograms = [];
@@ -4448,7 +4350,6 @@ async function checkShowWizard() {
   }
   if (!currentUser) return;
   var { data: profile } = await sb.from('profiles').select('*').eq('id', currentUser.id).single();
-  // Only show wizard if no program AND no logged data (truly new user)
   if (!profile || !profile.program_id) {
     var { data: sets } = await sb.from('workout_sets').select('id').eq('user_id', currentUser.id).limit(1);
     if (!sets || sets.length === 0) {
@@ -4460,11 +4361,9 @@ async function checkShowWizard() {
 async function showWizard() {
   wizardStep = 0;
   wizardData = { days: 0, equipment: '', programId: '' };
-  
-  // Load all programs
+
   var { data } = await sb.from('workout_programs').select('id, name, description, weeks');
   if (data) {
-    // Load day counts for each program
     for (var i = 0; i < data.length; i++) {
       var { data: days } = await sb.from('program_days')
         .select('name, is_rest')
@@ -4472,12 +4371,11 @@ async function showWizard() {
         .order('day_number');
       data[i].days = days || [];
       data[i].totalDays = days ? days.filter(function(d) { return !d.is_rest; }).length : 0;
-      
+
       var { count } = await sb.from('program_exercises')
         .select('*', { count: 'exact', head: true })
         .in('day_id', (days || []).map(function(d) { return d.id; }));
     }
-    // Get exercise counts via program_days
     for (var j = 0; j < data.length; j++) {
       var { data: pDays } = await sb.from('program_days')
         .select('id')
@@ -4492,12 +4390,11 @@ async function showWizard() {
     }
     wizardPrograms = data;
   }
-  
-  // Detect equipment from program names
+
   wizardPrograms.forEach(function(p) {
     p.isDBBW = p.name.toLowerCase().includes('db/bw') || p.name.toLowerCase().includes('dumbbell') || p.name.toLowerCase().includes('bodyweight');
   });
-  
+
   renderWizardStep();
   document.getElementById('setup-wizard').classList.add('open');
 }
@@ -4539,10 +4436,10 @@ function renderWizardStep() {
     d.className = 'wizard-dot' + (di === wizardStep ? ' active' : di < wizardStep ? ' done' : '');
     dots.appendChild(d);
   }
-  
+
   var el = document.getElementById('wizard-content');
   el.innerHTML = '';
-  
+
   if (wizardStep === 0) {
     el.innerHTML = '<div class="wizard-step-label">Build Your Program</div>' +
       '<div class="wizard-title">How many days can you <span>train?</span></div>' +
@@ -4550,7 +4447,7 @@ function renderWizardStep() {
       '<div class="wizard-day-grid" id="wiz-day-grid"></div>' +
       '<button class="wizard-next" id="wiz-next-0">Next \u2192</button>' +
       '<div class="wizard-skip" onclick="closeWizard()">Skip setup \u2014 use default program</div>';
-    
+
     var grid = document.getElementById('wiz-day-grid');
     [3,4,5,6,7].forEach(function(n) {
       var btn = document.createElement('button');
@@ -4559,18 +4456,18 @@ function renderWizardStep() {
       btn.onclick = function() { wizardData.days = n; renderWizardStep(); };
       grid.appendChild(btn);
     });
-    
+
     var nextBtn = document.getElementById('wiz-next-0');
     nextBtn.disabled = wizardData.days === 0;
     nextBtn.onclick = function() { wizardStep = 1; renderWizardStep(); };
-  
+
   } else if (wizardStep === 1) {
     el.innerHTML = '<div class="wizard-step-label">Equipment Check</div>' +
       '<div class="wizard-title">What do you have <span>access to?</span></div>' +
       '<div class="wizard-sub">We will match you with the right exercises.</div>' +
       '<div id="wiz-equip-list"></div>' +
       '<button class="wizard-next" id="wiz-next-1">Next \u2192</button>';
-    
+
     var equipList = document.getElementById('wiz-equip-list');
     [{key:'gym', icon:'\ud83c\udfcb\ufe0f', name:'Full Gym', desc:'Barbells, machines, cables, dumbbells'},
      {key:'dbbw', icon:'\ud83d\udcaa', name:'Dumbbells & Bodyweight', desc:'Home gym, no machines needed'}
@@ -4583,23 +4480,23 @@ function renderWizardStep() {
       card.onclick = function() { wizardData.equipment = eq.key; renderWizardStep(); };
       equipList.appendChild(card);
     });
-    
+
     var nextBtn1 = document.getElementById('wiz-next-1');
     nextBtn1.disabled = !wizardData.equipment;
     nextBtn1.onclick = function() { wizardStep = 2; renderWizardStep(); };
-  
+
   } else if (wizardStep === 2) {
     var filtered = wizardPrograms.filter(function(p) {
       return wizardData.equipment === 'dbbw' ? p.isDBBW : !p.isDBBW;
     });
-    
+
     el.innerHTML = '<div class="wizard-step-label">Choose Your Program</div>' +
       '<div class="wizard-title">Pick a <span>program</span></div>' +
       '<div class="wizard-sub">Showing programs for ' + wizardData.days + ' days, ' + (wizardData.equipment === 'gym' ? 'full gym' : 'dumbbells & bodyweight') + '.</div>' +
       '<div id="wiz-prog-list"></div>' +
       '<div style="padding:10px;text-align:center;max-width:420px;color:rgba(255,255,255,0.2);font-size:13px;">Need something different?<br><span style="color:#FF9F0A;font-weight:600;">Ask your coach for a custom program</span></div>' +
       '<button class="wizard-next" id="wiz-next-2">Select Program \u2192</button>';
-    
+
     var progList = document.getElementById('wiz-prog-list');
     if (filtered.length === 0) {
       progList.innerHTML = '<div style="text-align:center;color:var(--text-tertiary);padding:20px;font-size:14px;">No matching programs found.<br><span style="color:#FF9F0A;">Ask your coach for a custom program.</span></div>';
@@ -4616,11 +4513,11 @@ function renderWizardStep() {
       card.onclick = function() { wizardData.programId = p.id; renderWizardStep(); };
       progList.appendChild(card);
     });
-    
+
     var nextBtn2 = document.getElementById('wiz-next-2');
     nextBtn2.disabled = !wizardData.programId;
     nextBtn2.onclick = function() { wizardStep = 3; renderWizardStep(); };
-  
+
   } else if (wizardStep === 3) {
     var selected = wizardPrograms.find(function(p) { return p.id === wizardData.programId; });
     el.innerHTML = '<div style="text-align:center;padding-top:40px;">' +
@@ -4640,15 +4537,12 @@ function renderWizardStep() {
           '<div style="font-size:10px;color:rgba(255,255,255,0.35);text-transform:uppercase;letter-spacing:0.8px;margin-top:2px;">Weeks</div></div>' +
       '</div>' +
       '<button class="wizard-next" id="wiz-finish">Start Training \u2192</button></div>';
-    
+
     document.getElementById('wiz-finish').onclick = finishWizard;
   }
 }
 
-// ════════════════════════════════════════════════════════════
 // DAILY WEIGH-INS
-// ════════════════════════════════════════════════════════════
-
 function toggleDailyGrid(week) {
   var grid = document.getElementById('daily-grid-' + week);
   var btn = document.getElementById('expand-btn-' + week);
@@ -4664,33 +4558,28 @@ function onDailyWeightInput(week) {
   if (!grid) return;
   var inputs = grid.querySelectorAll('.daily-input');
   var vals = [];
-  
-  // Save each input value to localStorage and queue remote save
+
   inputs.forEach(function(inp, idx) {
     var v = inp.value;
     lsSet('dw_' + week + '_' + idx, v);
     if (parseFloat(v) > 0) vals.push(parseFloat(v));
-    // Debounced remote save
     clearTimeout(inp._saveTimer);
     inp._saveTimer = setTimeout(function() {
       saveDailyWeightRemote(week, idx, v);
     }, 800);
   });
-  
-  // Real-time average
+
   var avgEl = document.getElementById('daily-avg-' + week);
   if (avgEl) {
     if (vals.length > 0) {
       var avg = (vals.reduce(function(a,b) { return a+b; }, 0) / vals.length).toFixed(1);
       avgEl.textContent = 'avg: ' + avg + ' lbs';
-      // Auto-update weekly weight
       lsSet(bwKey(week), avg);
       var row = document.getElementById('wt-row-' + week);
       if (row) {
         var weekInput = row.querySelector('.wt-input');
         if (weekInput) weekInput.value = avg;
       }
-      // Update measurement card display
       var measAvg = document.getElementById('meas-week-avg-' + week);
       if (measAvg) measAvg.innerHTML = avg + ' <span style="font-size:13px;color:rgba(255,159,10,0.4);font-weight:600;">lbs</span>';
       saveBodyWeightRemote(week, avg);
@@ -4698,8 +4587,7 @@ function onDailyWeightInput(week) {
       avgEl.textContent = 'avg: —';
     }
   }
-  
-  // Live stat + chart refresh
+
   updateWeightDeltas();
   updateWeightStats();
   drawBodyWeightChart();
@@ -4735,7 +4623,6 @@ function updateDailyAvg(week) {
       var avg = (vals.reduce(function(a,b){ return a+b; }, 0) / vals.length).toFixed(1);
       avgEl.textContent = 'avg: ' + avg + ' lbs';
 
-      // Auto-update weekly weight with average
       var row = document.getElementById('wt-row-' + week);
       if (row) {
         var weekInput = row.querySelector('.wt-input');
@@ -4774,10 +4661,7 @@ async function loadDailyWeights() {
   }
 }
 
-// ════════════════════════════════════════════════════════════
 // WORKOUT TIMER
-// ════════════════════════════════════════════════════════════
-
 var workoutTimerInterval = null;
 var workoutTimerStart = null;
 var workoutTimerPaused = false;
@@ -4852,9 +4736,8 @@ function getWorkoutDuration() {
 function togglePauseTimer() {
   var dot = document.getElementById('timer-dot');
   var pauseBtn = document.getElementById('timer-pause-btn');
-  
+
   if (!workoutTimerPaused) {
-    // Pause
     workoutTimerPaused = true;
     workoutTimerPausedElapsed = Math.floor((Date.now() - workoutTimerStart) / 1000);
     if (workoutTimerInterval) clearInterval(workoutTimerInterval);
@@ -4862,7 +4745,6 @@ function togglePauseTimer() {
     if (dot) { dot.style.animation = 'none'; dot.style.opacity = '0.3'; }
     if (pauseBtn) pauseBtn.textContent = '▶';
   } else {
-    // Resume — adjust start time to account for paused duration
     workoutTimerPaused = false;
     workoutTimerStart = Date.now() - (workoutTimerPausedElapsed * 1000);
     if (dot) { dot.style.animation = 'pulse 1.5s ease infinite'; dot.style.opacity = '1'; }
@@ -4872,7 +4754,6 @@ function togglePauseTimer() {
   }
 }
 
-// Resume timer display when phone unlocks / tab refocuses
 document.addEventListener('visibilitychange', function() {
   if (!document.hidden && workoutTimerStart && !workoutTimerPaused) {
     updateWorkoutTimer();
@@ -4882,39 +4763,34 @@ document.addEventListener('visibilitychange', function() {
   }
 });
 
-// ════════════════════════════════════════════════════════════
 // BODY MEASUREMENTS
-// ════════════════════════════════════════════════════════════
-
 var MEAS_FIELDS = ['arms', 'chest', 'waist', 'hips', 'thighs'];
 
 function buildMeasurements() {
   var container = document.getElementById('measurements-container');
   if (!container) return;
   container.innerHTML = '';
-  
+
   var totalWeeks = getWeeks();
   var dayLabels = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
-  
+
   for (var i = 0; i < totalWeeks; i++) {
     var w = weekOffset + i;
     var isCur = w === selectedWeek;
     var hasData = MEAS_FIELDS.some(function(f) { return lsGet('meas_' + w + '_' + f); });
     var weekWeight = lsGet(bwKey(w)) || '';
-    
-    // Calculate daily average
+
     var dailyVals = [];
     for (var d = 0; d < 7; d++) {
       var dv = lsGet('dw_' + w + '_' + d);
       if (dv && parseFloat(dv) > 0) dailyVals.push(parseFloat(dv));
     }
     var avgStr = dailyVals.length > 0 ? (dailyVals.reduce(function(a,b){return a+b;},0) / dailyVals.length).toFixed(1) : '';
-    
+
     var section = document.createElement('div');
     section.className = 'meas-section' + (isCur ? ' open' : '');
     section.id = 'meas-section-' + w;
-    
-    // Build daily rows
+
     var dailyHtml = dayLabels.map(function(dl, di) {
       var dVal = lsGet('dw_' + w + '_' + di) || '';
       return '<div class="daily-row">' +
@@ -4922,7 +4798,7 @@ function buildMeasurements() {
         '<input type="number" inputmode="decimal" class="daily-input" placeholder="— lbs" value="' + dVal + '" data-week="' + w + '" data-day="' + di + '" oninput="onDailyWeightInput(' + w + ')">' +
       '</div>';
     }).join('');
-    
+
     section.innerHTML =
       '<div class="meas-header" onclick="document.getElementById(\'meas-section-' + w + '\').classList.toggle(\'open\')">' +
         '<div class="meas-title">Week ' + (w + 1) + (isCur ? ' <span style="font-size:10px;background:rgba(255,159,10,0.15);padding:1px 6px;border-radius:4px;">now</span>' : '') + '</div>' +
@@ -4961,7 +4837,7 @@ function buildMeasurements() {
         '</div>' +
         '<button class="meas-save-btn" onclick="saveMeasurements(' + w + ', this)">Save All</button>' +
       '</div>';
-    
+
     container.appendChild(section);
   }
 }
@@ -4969,7 +4845,6 @@ function buildMeasurements() {
 function quickSaveWeight(week, val) {
   lsSet(bwKey(week), val);
   saveBodyWeightRemote(week, val);
-  // Update the weight tracker row too
   var row = document.getElementById('wt-row-' + week);
   if (row) {
     var input = row.querySelector('.wt-input');
@@ -4982,22 +4857,22 @@ function quickSaveWeight(week, val) {
 
 async function saveMeasurements(week, btn) {
   if (isGuest) return;
-  
+
   var section = document.getElementById('meas-section-' + week);
   var inputs = section.querySelectorAll('.meas-input');
   var data = { user_id: currentUser.id, week: week };
-  
+
   inputs.forEach(function(input) {
     var field = input.getAttribute('data-field');
     var val = input.value;
     lsSet('meas_' + week + '_' + field, val);
     data[field] = val ? parseFloat(val) : null;
   });
-  
+
   showSyncIndicator('saving');
   await sb.from('body_measurements').upsert(data, { onConflict: 'user_id,week' });
   hideSyncIndicator();
-  
+
   btn.textContent = '✓ Saved';
   btn.style.background = 'rgba(48,209,88,0.2)';
   btn.style.color = '#30D158';
@@ -5020,10 +4895,7 @@ async function loadMeasurements() {
   }
 }
 
-// ════════════════════════════════════════════════════════════
 // CARDIO LOGGING
-// ════════════════════════════════════════════════════════════
-
 var CARDIO_TYPES = ['Treadmill', 'Stair Master', 'Bike', 'Elliptical', 'Rowing', 'Jump Rope', 'Walking', 'Other'];
 var selectedCardioType = '';
 
@@ -5101,7 +4973,6 @@ async function saveCardio() {
 
   updateCardioBadge(duration);
 
-  // Flash save confirmation
   var btn = document.querySelector('.cardio-save-btn');
   btn.textContent = '✓ Saved';
   btn.style.background = 'rgba(48,209,88,0.2)';
@@ -5115,10 +4986,7 @@ async function saveCardio() {
   }, 2000);
 }
 
-// ════════════════════════════════════════════════════════════
 // PROGRESS PHOTOS (5 Poses)
-// ════════════════════════════════════════════════════════════
-
 var POSE_NAMES = [
   { name: 'Front Relaxed',   short: 'Front' },
   { name: 'Back Relaxed',    short: 'Back' },
@@ -5230,7 +5098,7 @@ async function loadPoseThumbs(week) {
 }
 
 async function loadAllPhotoThumbs() {
-  // No-op on initial load — thumbs load when pose grid is opened
+  // No-op on initial load. Thumbs load when the pose grid is opened.
 }
 
 async function viewPose(week, poseIdx) {
@@ -5252,7 +5120,6 @@ function closePhotoViewer(e) {
   }
 }
 
-
 // Register Service Worker
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').then(function(reg) {
@@ -5261,7 +5128,6 @@ if ('serviceWorker' in navigator) {
     console.log('SW registration failed:', e.message);
   });
 }
-
 </script>
 </body>
 </html>
